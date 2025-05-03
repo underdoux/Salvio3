@@ -1,6 +1,6 @@
 <?php
-// Ensure no layout is loaded for error page
-$this->layout = null;
+// Simple 404 error page without requiring object context
+$baseUrl = isset($baseUrl) ? $baseUrl : '';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -47,7 +47,7 @@ $this->layout = null;
         <a href="<?= $baseUrl ?>/" class="back-link">Back to Home</a>
     </div>
 
-    <?php if (isset($debugInfo)): ?>
+    <?php if (isset($debugInfo) && defined('DEBUG_MODE') && DEBUG_MODE): ?>
     <div class="debug-panel">
         <h4>Debug Information</h4>
         <pre><?= json_encode($debugInfo, JSON_PRETTY_PRINT) ?></pre>
