@@ -1,0 +1,19 @@
+# Konfigurasi lokal & kredensial
+config/database.local.php
+config/installed.php
+config/installed.php.bak
+
+# Log runtime
+logs/
+storage/logs/*.log
+*.log
+
+# Sistem & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependensi (jika suatu saat pakai composer/npm)
+vendor/
+node_modules/
